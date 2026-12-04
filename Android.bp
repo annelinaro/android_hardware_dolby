@@ -13,6 +13,9 @@
 // limitations under the License.
 
 soong_namespace {
+    imports: [
+        "vendor/motorola/sm8475-common",
+    ],
 }
 
 prebuilt_etc_xml {
@@ -286,7 +289,7 @@ cc_prebuilt_library_shared {
 			shared_libs: ["liblog", "libutils", "libcutils", "libaudioutils", "libdapparamstorage", "libhidlbase", "libstagefright_foundation-v33", "libdlbpreg", "vendor.dolby.hardware.dms@2.0", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
-	compile_multilib: "both",
+	compile_multilib: "64",
 	relative_install_path: "soundfx",
 	prefer: true,
 	soc_specific: true,
@@ -308,7 +311,7 @@ cc_prebuilt_library_shared {
 			shared_libs: ["liblog", "libutils", "libcutils", "libaudioutils", "libdapparamstorage", "libhidlbase", "vendor.dolby.hardware.dms@2.0", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
-	compile_multilib: "both",
+	compile_multilib: "64",
 	relative_install_path: "soundfx",
 	prefer: true,
 	soc_specific: true,
@@ -330,7 +333,7 @@ cc_prebuilt_library_shared {
 			shared_libs: ["liblog", "libutils", "libcutils", "libaudioutils", "libdapparamstorage", "libhidlbase", "vendor.dolby.hardware.dms@2.0", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
-	compile_multilib: "both",
+	compile_multilib: "64",
 	relative_install_path: "soundfx",
 	prefer: true,
 	soc_specific: true,
